@@ -1,0 +1,7 @@
+Configuration,Hidden Layers,Neurons,Learning Rate,Activation,Batch Size,Train Accuracy,Test Accuracy,Train Loss,Test Loss
+Baseline,1,16,0.001,relu,32,0.985,0.9825,0.058,0.0815
+"Deeper (3 layers, 128 neurons)",3,32,0.001,relu,32,0.995,0.975,0.043,0.1604
+High LR (lr=0.01),1,64,0.01,relu,32,0.995,0.98,0.0406,0.1648
+Low LR (lr=0.0001),1,64,0.0001,relu,32,0.985,0.9825,0.1253,0.1351
+Tanh activation,1,64,0.001,tanh,32,0.9862,0.985,0.0502,0.0732
+Large batch (128),1,64,0.001,relu,128,0.985,0.9825,0.0664,0.0833
